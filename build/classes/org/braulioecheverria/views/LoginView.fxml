@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="430.0" prefWidth="815.0" xmlns="http://javafx.com/javafx/24" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.braulioecheverria.controllers.LoginViewController">
+   <children>
+      <Label layoutX="218.0" layoutY="22.0" text="Bienvenido">
+         <font>
+            <Font size="72.0" />
+         </font>
+      </Label>
+      <Label layoutX="121.0" layoutY="180.0" text="Usuario">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtUsername" layoutX="246.0" layoutY="180.0" prefHeight="35.0" prefWidth="418.0" />
+      <Label layoutX="98.0" layoutY="248.0" text="Contraseña">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnAceptar" layoutX="292.0" layoutY="338.0" mnemonicParsing="false" onAction="#eventoAceptar" prefHeight="35.0" prefWidth="135.0" text="Aceptar" textFill="#20bc59">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnCancelar" layoutX="465.0" layoutY="338.0" mnemonicParsing="false" onAction="#eventoCancelar" prefHeight="35.0" prefWidth="153.0" text="Cancelar" textFill="#da1c1c">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblRegister" layoutX="675.0" layoutY="387.0" onMouseClicked="#eventoRegistrarse" text="Registrarse" textFill="#104cd7">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="txtPassword" layoutX="246.0" layoutY="253.0" prefHeight="35.0" prefWidth="425.0" />
+   </children>
+</AnchorPane>
